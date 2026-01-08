@@ -1,0 +1,5 @@
+name,0
+name,0
+name,0
+
+ Key: Row 1 = easy, Row 2 = med, Row 3 = hard.
